@@ -1,4 +1,4 @@
-FROM nginx:1.31.10-alpine-slim
+FROM nginx:1.31.11-alpine-slim
 
 
 # 基础配置文件
